@@ -1,0 +1,5 @@
+127.0.0.1 - - [06/Jul/2026:14:32:10 +0000] "GET /index.html HTTP/1.1" 200 4321 "-" "Mozilla/5.0"
+8.8.8.8 - - [06/Jul/2026:14:33:15 +0000] "GET /dns-health-check HTTP/1.1" 200 512 "-" "Google-Bot"
+185.220.101.5 - - [06/Jul/2026:14:35:22 +0000] "POST /wp-login.php HTTP/1.1" 401 1024 "-" "Hydra-BruteForce"
+1.1.1.1 - - [06/Jul/2026:14:36:40 +0000] "GET /images/logo.png HTTP/1.1" 200 8912 "https://mysite.com/" "Mozilla/5.0"
+185.220.101.5 - - [06/Jul/2026:14:38:11 +0000] "POST /wp-login.php HTTP/1.1" 401 1024 "-" "Hydra-BruteForce"
